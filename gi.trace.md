@@ -4,7 +4,21 @@ aka SV_Trace
 `trace_t SV_Trace (vec3_t start, vec3_t mins, vec3_t maxs, vec3_t end, edict_t *passedict, int contentmask)`
 
 ## Arguments
-WIP
+* **start:** WIP
+* **mins:** WIP
+* **maxs:** WIP
+* **end:** WIP
+* **passedict:** WIP
+* **contentmask:** Defines a content mask type to stop at.
+  * MASK_ALL - all content flags
+  * MASK_SOLID - content flag SOLID and WINDOW
+  * MASK_PLAYERSOLID - content flag SOLID, PLAYERCLIP, WINDOW, and MONSTER
+  * MASK_DEADSOLID - content flag SOLID, PLAYERCLIP, and WINDOW
+  * MASK_MONSTERSOLID - content flag SOLID, MONSTERCLIP, WINDOW, and MONSTER
+  * MASK_WATER - content flag WATER, LAVA, and SLIME
+  * MASK_OPAQUE - content flag SOLID, LAVA, and SLIME
+  * MASK_SHOT - content flag SOLID, MONSTER, WINDOW, and DEADMONSTER
+  * MASK_CURRENT	- all CURRENT content flags
 
 # Function
 WIP

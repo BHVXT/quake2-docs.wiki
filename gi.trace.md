@@ -4,10 +4,10 @@ aka SV_Trace
 `trace_t SV_Trace (vec3_t start, vec3_t mins, vec3_t maxs, vec3_t end, edict_t *passedict, int contentmask)`
 
 ## Arguments
-* **start:** WIP
+* **start:** Defines the point to start the trace.
 * **mins:** WIP
 * **maxs:** WIP
-* **end:** WIP
+* **end:** Defines the point to end the trace.
 * **passedict:** WIP
 * **contentmask:** Defines a content mask type to stop at.
   * MASK_ALL - all content flags
